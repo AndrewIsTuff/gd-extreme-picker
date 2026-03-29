@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Cataclysm",
+    "difficulty": "entry",
+    "skills": ["wave", "ship"],
+    "style": ["hell"],
+    "length": "medium",
+    "learning": "consistent"
+  },
+    {
+    "name": "Red World",
+    "difficulty": "entry",
+    "skills": ["ship", "slow"],
+    "style": ["hell"],
+    "length": "medium",
+    "learning": "consistent"
+  },
+  {
+    "name": "Acu",
+    "difficulty": "entry",
+    "skills": ["timing", "wave"],
+    "style": ["modern"],
+    "length": "medium",
+    "learning": "consistent"
+  },
+   {
+    "name": "troll level",
+    "difficulty": "entry",
+    "skills": ["timing", "memory", "cube"],
+    "style": ["modern"],
+    "length": "medium",
+    "learning": "consistent"
+  },
+   {
+    "name": "Through the Decay",
+    "difficulty": "entry",
+    "skills": ["cube", "timing", "slow"],
+    "style": ["modern"],
+    "length": "medium",
+    "learning": "consistent"
+  },
+   {
+    "name": "Sweater Weather",
+    "difficulty": "entry",
+    "skills": ["timing", "ship"],
+    "style": ["modern"],
+    "length": "medium",
+    "learning": "consistent"
+  },
+   {
+    "name": "Erosion",
+    "difficulty": "entry",
+    "skills": ["memory", "timing"], 
+    "style": ["modern"],
+    "length": "medium",
+    "learning": "consistent"
+  },
+    {
+    "name": "Sonic Wave",
+    "difficulty": "mid",
+    "skills": ["timing", "wave"],
+    "style": ["nine circles"],
+    "length": "medium",
+    "learning": "consistent"
+  },
+  {
+    "name": "Bloodbath",
+    "difficulty": "mid",
+    "skills": ["ship", "timing"],
+    "style": ["hell"],
+    "length": "long",
+    "learning": "consistent"
+  },
+    {
+    "name": "Yatagarasu",
+    "difficulty": "mid",
+    "skills": ["ship", "timing", "wave"],
+    "style": ["hell"],
+    "length": "long",
+    "learning": "consistent"
+  },
+  {
+    "name": "Kenos",
+    "difficulty": "top",
+    "skills": ["wave", "timing"],
+    "style": ["modern"],
+    "length": "medium",
+    "learning": "fast"
+  },
+   {
+    "name": "Limbo",
+    "difficulty": "top",
+    "skills": ["memory", "timing"],
+    "style": ["modern"],
+    "length": "XL",
+    "learning": "fast"
+  },
+  {
+    "name": "Firework",
+    "difficulty": "top",
+    "skills": ["timing", "ship"],
+    "style": ["modern"],
+    "length": "long",
+    "learning": "fast"
+  }
+  
+]

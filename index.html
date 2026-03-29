@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Extreme Demon Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Extreme Demon Finder</h1>
+
+    <div class="question">
+      <label>Primary Skill</label>
+      <select id="skill1">
+        <option value="wave">Wave</option>
+        <option value="ship">Ship</option>
+        <option value="timing">Timing</option>
+        <option value="memory">Memory</option>
+        <option value="cube">Cube</option>
+        <option value="slow">Slow</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <label>Secondary Skill</label>
+      <select id="skill2">
+        <option value="wave">Wave</option>
+        <option value="ship">Ship</option>
+        <option value="timing">Timing</option>
+        <option value="memory">Memory</option>
+        <option value="cube">Cube</option>
+        <option value="slow">Slow</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <label>Difficulty</label>
+      <select id="difficulty">
+        <option value="entry">Entry Extreme</option>
+        <option value="mid">Mid Extreme</option>
+        <option value="top">Top Extreme</option>
+      </select>
+    </div>
+
+    <button onclick="getResult()">Find Levels</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
